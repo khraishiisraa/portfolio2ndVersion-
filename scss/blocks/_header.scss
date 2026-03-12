@@ -1,0 +1,117 @@
+@use "../utils/utils" as *;
+
+
+.header {
+  @include flex-center;
+  justify-content: space-between;
+  padding: 20px;
+  background: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+
+  z-index: 1000; 
+// Navbar shrink on scroll تقليص الهيدير مع التمرير
+  backdrop-filter: blur(10px);
+  transition: all 0.3 ease;
+}
+
+.header:hover{
+  padding: 10px 20px;
+}
+
+// add animation
+.projects__item {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.projects__item:nth-child(2) { animation-delay: 0.2s; }
+.projects__item:nth-child(3) { animation-delay: 0.4s; }
+.projects__item:nth-child(4) { animation-delay: 0.6s; }
+
+.header__menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.header__menu a {
+  text-decoration: none;
+  color: $secondary-color;
+  font-weight: bold;
+}
+
+.menu-icon {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+
+.menu-icon span {
+  width: 25px;
+  height: 3px;
+  background: black;
+  display: block;
+}
+
+#menu-toggle {
+  display: none;
+}
+
+@include mobile {
+
+  .menu-icon {
+    display: flex;
+  }
+
+  .header__nav {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+    display: none;
+  }
+
+  .header__menu {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+}
+
+#menu-toggle:checked + .menu-icon + .header__nav {
+  display: block;
+}
+
+// إعداد الداكن للهيدر والميني
+
+@media (prefers-color-scheme: dark) {
+  .header {
+    background-color: #000;
+    color: white;
+
+    h1{
+        color:#fff;
+    }
+
+    .header__menu a {
+      color: white;
+    }
+
+    .menu-icon span {
+      background: white; // خطوط المينيو
+    }
+  }
+}
+// تعطيل الانيميشن
+@media (prefers-reduced-motion: reduce){
+  *{
+    animation: none !important;
+    transition: none !important;
+  }
+}

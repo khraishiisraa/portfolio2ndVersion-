@@ -1,0 +1,72 @@
+@use "../utils/utils" as *;
+
+.contact {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.contact__icons {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.contact__icon {
+  width: 60px;
+  height: 60px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 26px;
+  color: white;
+
+  border-radius: 50%;
+  text-decoration: none;
+
+  background: #222;
+
+  transition: 0.3s;
+}
+
+.contact__icon:hover {
+  transform: scale(1.1);
+}
+
+/* Electric Glow Animation */
+@keyframes electricGlow {
+
+  0% {
+    box-shadow:
+      0 0 5px #00ffff,
+      0 0 10px #00ffff,
+      0 0 20px #00ffff;
+  }
+
+  50% {
+    box-shadow:
+      0 0 10px #ff00ff,
+      0 0 20px #ff00ff,
+      0 0 30px #ff00ff;
+  }
+
+  100% {
+    box-shadow:
+      0 0 5px #00ffff,
+      0 0 10px #00ffff,
+      0 0 20px #00ffff;
+  }
+
+}
+
+/* Dark Mode Effect */
+@media (prefers-color-scheme: dark) {
+
+  .contact__icon {
+    background: #111;
+    animation: electricGlow 2s infinite alternate;
+  }
+
+}

@@ -1,0 +1,17 @@
+@use "../utils/utils" as *;
+
+body {
+  font-family: $font-main;
+  background: $bg-color;
+  color: $text-color;
+  line-height: 1.6;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  color: $secondary-color;
+}

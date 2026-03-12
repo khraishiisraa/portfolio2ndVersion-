@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+  <!-- مكتبه الايقونات -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Link to compiled CSS from Sass -->
+  <link rel="stylesheet" href="/dist/main.css">
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <h1 class="header__title">My Portfolio</h1>
+    <!-- زر المينيو للموبايل -->
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="menu-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </label>
+     <!-- Navigation -->
+    <nav class="header__nav">
+      <ul class="header__menu">
+        <li class="header__item"><a href="#banner">Home</a></li>
+        <li class="header__item"><a href="#projects">Projects</a></li>
+        <li class="header__item"><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Banner -->
+  <section id="banner" class="banner">
+    <h2 class="banner__title">Israa K. K. Khraishi</h2>
+    <h3>I'm an <span>engineer</span></h3>
+    <p class="banner__text">my hope is drawing</p>
+    <div class="banner__buttons">
+        <a href="src/files/cv uda.pdf" download class="btn cv">Download CV</a>
+        <a href="#contact" class="btn contact">Contact Me</a>
+    </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2 class="projects__title">Projects</h2>
+
+  <div class="projects__list">
+    <article class="projects__item">
+      <div class="projects__img">
+        <img src="src/images/game.png" alt="Project One Image">
+      </div>
+      <div class="projects__content">
+        <h3>Adventure game</h3>
+        <p>Python Adventure game, choose your player Find three treasures 🏆 choose your enter place 🏝🛕🗼 kill the guards 🐍🐯🦂 choose your weapon[Magic fire, mirror ,spear]</p>
+        <a href="https://github.com/khraishiisraa/myUdacity_project_game" class="btn">View Project</a>
+      </div>
+    </article>
+
+    <article class="projects__item">
+      <div class="projects__img">
+        <img src="src/images/my kitchen.png" alt="Project Two Image">
+      </div>
+      <div class="projects__content">
+        <h3>kitchen website</h3>
+        <p>web page for recipes first version, HTML, CSS,JS. Hero Section
+
+Displays 3 images of the recipes. Each image acts as a button that scrolls or jumps to the recipe section.</p>
+        <a href="https://github.com/khraishiisraa/mykitchen_firstTry" class="btn">View Project</a>
+      </div>
+    </article>
+
+    <article class="projects__item">
+      <div class="projects__img">
+        <img src="src/images/calculator.png" alt="Project Three Image">
+      </div>
+      <div class="projects__content">
+        <h3>My Web calculator</h3>
+        <p>science web calculator (js, css, html) in the same file.Features:Scientific Functions,Trigonometric Functions</p>
+        <a href="https://github.com/khraishiisraa/myWeb-calculator" class="btn">View Project</a>
+      </div>
+    </article>
+
+    <article class="projects__item">
+      <div class="projects__img">
+        <img src="src/images/busines-landingWebsite.png" alt="Project Four Image">
+      </div>
+      <div class="projects__content">
+        <h3>Busines website</h3>
+        <p>Layout Techniques Used display: flex display: grid repeat(auto-fit, minmax()) float with clearfix Sticky navigation bar</p>
+        <a href="https://github.com/khraishiisraa/Business-landing-websiteProject?tab=readme-ov-file" class="btn">View Project</a>
+      </div>
+    </article>
+  </div>
+  <!-- زر عرض كل المشاريع -->
+  <div class="projects__all-btn">
+    <a href="https://github.com/khraishiisraa?tab=repositories" class="btn" target="_blank">View All Projects</a>
+  </div>
+</section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <h2 class="contact__title">Contact Me</h2>
+
+    <div class="contact__icons">
+
+        <a href="https://www.linkedin.com/in/israa-khraishi-52468b387/" target="_blank" class="contact__icon" aria-label="linkedin profile">
+        <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+
+        <a href="https://github.com/khraishiisraa?tab=repositories" target="_blank" class="contact__icon"  aria-label="Github profile">
+        <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="mailto:eng.israa555@gmail.com" class="contact__icon" aria-label="gmail">
+        <i class="fa-solid fa-envelope"></i>
+        </a>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2026 Israa Portfolio</p>
+  </footer>
+<a href="#banner" class="back-to-top">⇑</a>
+</body>
+</html>
